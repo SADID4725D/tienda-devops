@@ -7,7 +7,7 @@ import java.math.RoundingMode;
 public final class Precio {
 
     /** Impuesto sobre ventas (ISV) de Honduras: 15 %. */
-    public static final BigDecimal ISV = new BigDecimal("0.18");
+    public static final BigDecimal ISV = new BigDecimal("0.15");
 
     private Precio() { }
 
